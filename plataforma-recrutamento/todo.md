@@ -1,0 +1,87 @@
+# Project TODO
+
+- [x] Analisar os PDFs e o conteúdo fornecido para registrar a estrutura, identidade visual e fluxos de referência.
+- [x] Definir os modelos persistentes para vagas, candidaturas, histórico de etapas e configurações da plataforma.
+- [x] Aplicar migrações do banco de dados para as entidades de recrutamento.
+- [x] Implementar procedimentos protegidos para gestão administrativa e procedimentos públicos para consulta de vagas.
+- [x] Implementar armazenamento seguro de currículos, com validação de tipo, chave privada e links temporários vinculados a candidaturas autorizadas.
+- [x] Implementar notificação ao responsável quando uma candidatura for enviada para vaga publicada.
+- [x] Construir landing page pública responsiva com apresentação da empresa, busca, filtros, lista de vagas e chamadas para candidatura.
+- [x] Construir página pública de detalhes da vaga com requisitos, benefícios, informações e chamada para candidatura.
+- [x] Implementar e registrar as rotas públicas de acesso e candidatura usadas pelas chamadas principais.
+- [x] Adicionar tratamento explícito de erro nas consultas públicas de vagas, com mensagem apropriada e nova tentativa.
+- [x] Corrigir consultas que retornam valor indefinido para que rotas sem registro exibam estados vazios sem erro de cliente.
+- [x] Estabilizar entradas de consulta no cliente para impedir carregamentos repetidos nas rotas públicas.
+- [x] Construir experiência de acesso para candidatos e área de acompanhamento das próprias candidaturas.
+- [x] Construir formulário de candidatura por vaga com dados profissionais, anexo de currículo e confirmação de envio.
+- [x] Construir painel administrativo protegido para indicadores e atalhos operacionais.
+- [x] Construir gestão administrativa de vagas com criação, edição, publicação, encerramento e lista de inscrições.
+- [x] Construir triagem administrativa de candidatos com filtros, perfil, currículo, candidatura, histórico e atualização de status.
+- [x] Construir configurações administrativas para informações institucionais e preferências da plataforma.
+- [x] Adicionar na gestão de vagas uma visualização real das inscrições por vaga, com ação para abrir a lista de candidatos daquela vaga.
+- [x] Completar a triagem administrativa com filtro por vaga e exibição dos dados completos da candidatura no painel de detalhe.
+- [x] Adaptar a interface à identidade, estrutura e hierarquia observadas nos PDFs, com responsividade e acessibilidade.
+- [x] Escrever e executar testes unitários para regras de vagas, candidaturas, permissões e notificações.
+- [x] Verificar rotas, permissões, upload seguro, visual desktop e visual móvel antes da entrega.
+- [x] Executar e registrar verificação funcional do fluxo completo de candidatura com upload real de currículo, confirmação de envio e acesso autorizado ao arquivo.
+- [x] Adicionar testes unitários das regras de negócio de vagas e candidaturas: criação/edição/publicação/encerramento, candidatura duplicada, histórico de status e autorização de currículo.
+- [x] Validar acessibilidade de navegação por teclado, foco visível, semântica e aderência final das telas às referências.
+- [x] Executar teste funcional assistido do fluxo de candidatura com currículo e confirmar o acesso autorizado ao arquivo após o envio.
+- [x] Cobrir em testes as regras de criação, edição, publicação e encerramento de vagas, além do registro explícito de histórico de status.
+- [x] Registrar a revisão de acessibilidade de foco, teclado, rótulos e hierarquia semântica nas telas principais.
+- [x] Cobrir regras puras de domínio para publicação e encerramento de vagas, além do mapeamento de etapas e histórico de candidaturas.
+- [x] Extrair e testar a regra pura que compõe o registro histórico de alteração de status da candidatura.
+- [x] Executar, antes de ativar a operação pública, uma candidatura com uma conta real de candidato e uma vaga publicada para verificar o envio do arquivo ao armazenamento integrado.
+- [x] Corrigir o retorno à página inicial a partir das experiências autenticadas e dos painéis protegidos.
+- [x] Validar a navegação entre home, acesso, candidatura, acompanhamento e administração após o login.
+- [x] Criar instruções completas de instalação, configuração de ambiente, banco de dados, armazenamento e execução local.
+- [x] Gerar um arquivo compactado com todos os fontes e documentos necessários para rodar a plataforma localmente.
+- [x] Orientar a configuração de um banco MySQL/TiDB local e a substituição do `DATABASE_URL` de exemplo antes da execução no computador do usuário.
+- [x] Corrigir os scripts de desenvolvimento e produção que usam sintaxe de variável de ambiente incompatível com Windows.
+- [x] Gerar e entregar um novo pacote local compatível com Windows.
+- [x] Mapear todas as referências à plataforma de IA nos arquivos públicos e de documentação.
+- [x] Remover referências visíveis de marca da interface, metadados e materiais de execução local.
+- [x] Preservar e documentar apenas os identificadores de integração que não podem ser renomeados sem substituir os respectivos serviços.
+- [x] Gerar um novo pacote local sem referências visíveis à marca removida.
+- [x] Restaurar contratos técnicos indispensáveis de runtime e sessão, mantendo-os isolados da interface e da documentação pública.
+- [x] Validar autenticação, sessão e acesso seguro a currículos após a revisão das integrações técnicas.
+- [x] Implementar login e cadastro locais por e-mail e senha, sem redirecionamento para serviço externo.
+- [x] Configurar o primeiro cadastro local como administrador da plataforma.
+- [x] Atualizar a página de acesso, documentação e pacote Windows para o novo login local.
+- [x] Ajustar o cookie de sessão para HTTP local, evitando bloqueio de `SameSite=None` sem HTTPS.
+- [x] Mapear a estrutura atual, as tecnologias e os fluxos de funcionamento da plataforma para fins didáticos.
+- [x] Escrever um guia de estudos pasta por pasta, com comandos, pontos de manutenção e procedimentos de correção.
+- [x] Revisar e entregar o guia de estudos técnico em formato Markdown.
+- [x] Orientar a aplicação da migração de senha no banco local quando a coluna `passwordHash` estiver ausente.
+- [x] Ajustar campos de data opcionais nas migrações para compatibilidade com MySQL/XAMPP local.
+- [x] Gerar e entregar pacote corrigido para instalação local limpa.
+- [x] Corrigir o diagrama Mermaid de arquitetura no guia de estudos para compatibilidade de renderização.
+- [x] Gerar um novo pacote local contendo a migração de datas compatível com MySQL/XAMPP.
+- [x] Orientar a confirmação e a correção segura do papel administrativo da conta local.
+- [x] Orientar o acesso e confirmar a permissão administrativa da conta na versão hospedada.
+- [x] Implementar página de perfil para usuários comuns com nome, avatar pela inicial, resumo do currículo e status das candidaturas.
+- [x] Disponibilizar logout acessível em todas as áreas autenticadas de candidatos.
+- [x] Adicionar vagas demonstrativas de programação, design e outras áreas para teste.
+- [x] Criar testes Vitest para perfil, logout e catálogo de vagas demonstrativas.
+- [x] Validar visualmente e salvar a versão publicada com as alterações.
+- [x] Exibir no perfil o arquivo/resumo real do currículo e tratar erro da consulta de perfil explicitamente.
+- [x] Adicionar logout também ao fluxo autenticado de candidatura.
+- [x] Tornar o carregamento das vagas demonstrativas independente da existência prévia de usuário.
+- [x] Criar teste específico para o procedimento protegido de perfil.
+- [x] Implementar bootstrap idempotente de vagas demonstrativas sem autor fictício hardcoded.
+- [x] Cobrir o procedimento de perfil com testes de sucesso, ausência de perfil e autenticação.
+- [x] Documentar o procedimento de acesso administrativo hospedado e registrar a verificação técnica da permissão publicada.
+- [x] Registrar separadamente a proteção pública observada e a validação reproduzível de admin, deixando explícita a ausência de sessão real no navegador de verificação.
+- [x] Revisar a linguagem visível da plataforma para português mais claro e consistente.
+- [x] Adicionar comentários didáticos somente nos trechos complexos do código.
+- [x] Preparar camada Laravel para acesso ao banco, documentando a integração sem quebrar a API atual.
+- [x] Validar instalação, testes e compatibilidade da integração Laravel.
+- [x] Substituir o ícone vermelho “P” pela logo Point Media enviada, usando asset hospedado.
+- [x] Aplicar a paleta Point Media na interface com contraste e responsividade.
+- [x] Atualizar favicon/metadados para a nova logo quando compatível com o asset recebido.
+- [x] Revisar de forma abrangente os textos visíveis do front-end e do painel, documentando ou testando os principais trechos alterados para garantir consistência do português.
+- [x] Validar a camada Laravel com conexão MySQL real e testar as rotas de vagas contra esse banco.
+- [x] Revisar e ajustar explicitamente os textos visíveis das telas principais: home, acesso, candidatura, perfil e painel administrativo.
+- [x] Documentar no guia ou changelog os principais textos revisados para comprovar consistência do português.
+- [x] Executar auditoria final das telas principais e corrigir rótulos residuais em inglês visíveis ao usuário.
+- [x] Gerar pacote ZIP atualizado para abrir e executar no VS Code, excluindo segredos e dependências instaladas.
