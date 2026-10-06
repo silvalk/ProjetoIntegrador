@@ -1,0 +1,93 @@
+[
+  {
+    "title": "Pessoa Desenvolvedora Front-end",
+    "department": "Tecnologia",
+    "location": "São Paulo, SP",
+    "workplaceType": "hybrid",
+    "employmentType": "full_time",
+    "level": "Pleno",
+    "salaryRange": "R$ 7.000 a R$ 10.000",
+    "description": "Construa interfaces digitais claras, acessíveis e performáticas em parceria com produto e design.",
+    "requirements": "React; TypeScript; HTML e CSS; Git; experiência com APIs REST.",
+    "benefits": "Plano de desenvolvimento; horário flexível; ambiente colaborativo.",
+    "status": "published"
+  },
+  {
+    "title": "Pessoa Desenvolvedora Back-end",
+    "department": "Tecnologia",
+    "location": "Remoto",
+    "workplaceType": "remote",
+    "employmentType": "full_time",
+    "level": "Pleno",
+    "salaryRange": "R$ 8.000 a R$ 12.000",
+    "description": "Evolua serviços confiáveis e escaláveis que sustentam produtos digitais de alto impacto.",
+    "requirements": "Node.js; TypeScript; bancos relacionais; APIs REST; testes automatizados.",
+    "benefits": "Trabalho remoto; verba para cursos; acompanhamento técnico.",
+    "status": "published"
+  },
+  {
+    "title": "Pessoa Desenvolvedora Full Stack",
+    "department": "Tecnologia",
+    "location": "Rio de Janeiro, RJ",
+    "workplaceType": "hybrid",
+    "employmentType": "full_time",
+    "level": "Sênior",
+    "salaryRange": "R$ 12.000 a R$ 16.000",
+    "description": "Atue de ponta a ponta no desenvolvimento de experiências digitais e serviços robustos.",
+    "requirements": "React; Node.js; TypeScript; SQL; arquitetura de software; code review.",
+    "benefits": "Modelo híbrido; participação em projetos estratégicos; trilha de liderança.",
+    "status": "published"
+  },
+  {
+    "title": "Pessoa Desenvolvedora Mobile",
+    "department": "Tecnologia",
+    "location": "Remoto",
+    "workplaceType": "remote",
+    "employmentType": "contract",
+    "level": "Pleno",
+    "salaryRange": "R$ 8.000 a R$ 11.000",
+    "description": "Crie experiências mobile consistentes para Android e iOS com foco em usabilidade.",
+    "requirements": "React Native ou Flutter; integração com APIs; publicação em lojas; testes.",
+    "benefits": "Contrato flexível; projeto de impacto; equipe multidisciplinar.",
+    "status": "published"
+  },
+  {
+    "title": "Pessoa Analista de Dados",
+    "department": "Dados e estratégia",
+    "location": "São Paulo, SP",
+    "workplaceType": "onsite",
+    "employmentType": "full_time",
+    "level": "Júnior",
+    "salaryRange": "R$ 4.500 a R$ 6.500",
+    "description": "Transforme dados em recomendações práticas para decisões de produto, comunicação e negócio.",
+    "requirements": "SQL; planilhas; visualização de dados; pensamento analítico; boa comunicação.",
+    "benefits": "Mentoria; cursos; contato com diferentes áreas do negócio.",
+    "status": "published"
+  },
+  {
+    "title": "Pessoa Product Designer",
+    "department": "Design",
+    "location": "Belo Horizonte, MG",
+    "workplaceType": "hybrid",
+    "employmentType": "full_time",
+    "level": "Pleno",
+    "salaryRange": "R$ 7.000 a R$ 10.000",
+    "description": "Projete jornadas digitais intuitivas conectando necessidades reais de pessoas e objetivos do negócio.",
+    "requirements": "Figma; pesquisa; prototipação; design system; colaboração com produto e tecnologia.",
+    "benefits": "Modelo híbrido; verba para eventos; cultura de feedback.",
+    "status": "published"
+  },
+  {
+    "title": "Pessoa Coordenadora de Projetos",
+    "department": "Operações",
+    "location": "São Paulo, SP",
+    "workplaceType": "hybrid",
+    "employmentType": "full_time",
+    "level": "Pleno",
+    "salaryRange": "R$ 7.500 a R$ 10.500",
+    "description": "Organize projetos multidisciplinares, conecte times e ajude a transformar planos em entregas.",
+    "requirements": "Gestão de projetos; comunicação; organização; familiaridade com métodos ágeis.",
+    "benefits": "Modelo híbrido; plano de desenvolvimento; autonomia.",
+    "status": "published"
+  }
+]
